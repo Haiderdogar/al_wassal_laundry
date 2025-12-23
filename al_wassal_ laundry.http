@@ -1,0 +1,6 @@
+@al_wassal__laundry_HostAddress = http://localhost:5257
+
+GET {{al_wassal__laundry_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
